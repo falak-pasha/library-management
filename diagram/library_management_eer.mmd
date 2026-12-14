@@ -1,0 +1,104 @@
+---
+title: library_management EER diagram (generated from live information_schema)
+---
+erDiagram
+    authors ||--o{ book_authors : "fk_book_authors_author"
+    books ||--o{ book_authors : "fk_book_authors_book"
+    books ||--o{ book_copies : "fk_book_copies_book"
+    categories ||--o{ books : "fk_books_category"
+    publishers ||--o{ books : "fk_books_publisher"
+    loans ||--o| fines : "fk_fines_loan"
+    book_copies ||--o{ loans : "fk_loans_copy"
+    members ||--o{ loans : "fk_loans_member"
+    staff ||--o{ loans : "fk_loans_staff"
+    books ||--o{ reservations : "fk_reservations_book"
+    members ||--o{ reservations : "fk_reservations_member"
+    publishers {
+        int publisher_id PK "NOT NULL"
+        varchar_120 name UK "NOT NULL"
+        varchar_80 city "NULL"
+        varchar_80 country "NULL"
+        varchar_200 website "NULL"
+    }
+    books {
+        int book_id PK "NOT NULL"
+        char_13 isbn UK "NOT NULL"
+        varchar_255 title "NOT NULL"
+        int publisher_id FK "NOT NULL"
+        int category_id FK "NOT NULL"
+        smallint publication_year "NOT NULL"
+        tinyint edition "NOT NULL"
+        varchar_30 language "NOT NULL"
+        smallint pages "NULL"
+    }
+    book_authors {
+        int book_id PK, FK "NOT NULL"
+        int author_id PK, FK "NOT NULL"
+        tinyint author_order "NOT NULL"
+    }
+    authors {
+        int author_id PK "NOT NULL"
+        varchar_60 first_name "NOT NULL"
+        varchar_60 last_name "NOT NULL"
+        varchar_60 nationality "NULL"
+        smallint birth_year "NULL"
+    }
+    categories {
+        int category_id PK "NOT NULL"
+        varchar_60 name UK "NOT NULL"
+        varchar_255 description "NULL"
+    }
+    book_copies {
+        int copy_id PK "NOT NULL"
+        int book_id FK "NOT NULL"
+        varchar_20 barcode UK "NOT NULL"
+        date acquisition_date "NOT NULL"
+        varchar_10 shelf_location "NOT NULL"
+        enum copy_condition "NOT NULL"
+        enum status "NOT NULL"
+    }
+    reservations {
+        int reservation_id PK "NOT NULL"
+        int book_id FK "NOT NULL"
+        int member_id FK "NOT NULL"
+        date reservation_date "NOT NULL"
+        date expiry_date "NOT NULL"
+        enum status "NOT NULL"
+    }
+    members {
+        int member_id PK "NOT NULL"
+        varchar_60 first_name "NOT NULL"
+        varchar_60 last_name "NOT NULL"
+        varchar_120 email UK "NOT NULL"
+        varchar_20 phone "NULL"
+        varchar_255 address "NULL"
+        enum membership_type "NOT NULL"
+        date join_date "NOT NULL"
+        enum status "NOT NULL"
+    }
+    staff {
+        int staff_id PK "NOT NULL"
+        varchar_60 first_name "NOT NULL"
+        varchar_60 last_name "NOT NULL"
+        varchar_120 email UK "NOT NULL"
+        enum role "NOT NULL"
+        date hire_date "NOT NULL"
+    }
+    loans {
+        int loan_id PK "NOT NULL"
+        int copy_id FK "NOT NULL"
+        int member_id FK "NOT NULL"
+        int issued_by FK "NOT NULL"
+        date loan_date "NOT NULL"
+        date due_date "NOT NULL"
+        date return_date "NULL"
+    }
+    fines {
+        int fine_id PK "NOT NULL"
+        int loan_id FK, UK "NOT NULL"
+        decimal amount "NOT NULL"
+        varchar_120 reason "NOT NULL"
+        date issued_date "NOT NULL"
+        date paid_date "NULL"
+        enum status "NOT NULL"
+    }

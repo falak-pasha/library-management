@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Library Management System</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">📚</span>
+        <div><strong>Library</strong><br><span class="muted small">Management System</span></div>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#/dashboard" data-page="dashboard"><span>📊</span> Dashboard</a>
+        <p class="nav-group">Circulation</p>
+        <a href="#/issue" data-page="issue"><span>📤</span> Issue Book</a>
+        <a href="#/returns" data-page="returns"><span>📥</span> Return Book</a>
+        <a href="#/loans" data-page="loans"><span>📋</span> Loans</a>
+        <a href="#/reservations" data-page="reservations"><span>🔖</span> Reservations</a>
+        <a href="#/fines" data-page="fines"><span>💰</span> Fines</a>
+        <p class="nav-group">Catalogue</p>
+        <a href="#/books" data-page="books"><span>📖</span> Books</a>
+        <a href="#/authors" data-page="authors"><span>✍️</span> Authors</a>
+        <a href="#/publishers" data-page="publishers"><span>🏢</span> Publishers</a>
+        <a href="#/categories" data-page="categories"><span>🏷️</span> Categories</a>
+        <p class="nav-group">People</p>
+        <a href="#/members" data-page="members"><span>👥</span> Members</a>
+        <a href="#/staff" data-page="staff"><span>🪪</span> Staff</a>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="btn btn-ghost menu-btn" id="menu-btn" aria-label="Toggle menu">☰</button>
+        <h1 id="page-title">Dashboard</h1>
+        <div class="user-box">
+          <span id="user-name" class="user-name"></span>
+          <span id="user-role" class="badge"></span>
+          <button class="btn btn-ghost" id="pw-btn" title="Change password">🔑</button>
+          <button class="btn btn-outline" id="logout-btn">Log out</button>
+        </div>
+      </header>
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

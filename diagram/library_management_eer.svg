@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1285" viewBox="0 0 1640 1285" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<style>.t{font-size:12.5px;fill:#1f2328}.pk{font-weight:700}.ty{font-size:11px;fill:#656d76}.h{font-size:14px;font-weight:700;fill:#fff}.b{font-size:8.5px;font-weight:700;fill:#fff}.edge{fill:none;stroke:#3d4a5c;stroke-width:1.6}.m line,.m circle{stroke:#3d4a5c;stroke-width:1.6}.n{font-size:10px;font-weight:700;fill:#fff}.lg{font-size:12px;fill:#1f2328}.lgs{font-size:11px;fill:#656d76}</style>
+<rect width="1640" height="1285" fill="#f6f8fa"/>
+<text x="40" y="44" font-size="24" font-weight="700" fill="#1f2328">Library Management System — EER Diagram</text>
+<text x="40" y="70" font-size="13" fill="#656d76">Schema <tspan font-weight="700">library_management</tspan> · 11 tables · 11 foreign keys · reverse-engineered from live information_schema (MySQL 127.0.0.1:3306) on 2026-12-11 19:27</text>
+<g><title>fk_book_authors_author: book_authors.author_id → authors.author_id</title><path class="edge" d="M1180.0,157.5 L1222.0,157.5 L1222.0,136.5 L1300.0,136.5"/>
+<g class="m">
+<line x1="1195.0" y1="157.5" x2="1180.0" y2="149.5"/><line x1="1195.0" y1="157.5" x2="1180.0" y2="157.5"/><line x1="1195.0" y1="157.5" x2="1180.0" y2="165.5"/><circle cx="1201.0" cy="157.5" r="4.5" fill="#ffffff"/>
+<line x1="1292.0" y1="129.5" x2="1292.0" y2="143.5"/><line x1="1286.0" y1="129.5" x2="1286.0" y2="143.5"/>
+</g>
+<circle cx="1261.0" cy="136.5" r="9" fill="#3d4a5c"/><text class="n" x="1261.0" y="140.0" text-anchor="middle">1</text></g>
+<g><title>fk_book_authors_book: book_authors.book_id → books.book_id</title><path class="edge" d="M880.0,136.5 L760.0,136.5"/>
+<g class="m">
+<line x1="865.0" y1="136.5" x2="880.0" y2="144.5"/><line x1="865.0" y1="136.5" x2="880.0" y2="136.5"/><line x1="865.0" y1="136.5" x2="880.0" y2="128.5"/><circle cx="859.0" cy="136.5" r="4.5" fill="#ffffff"/>
+<line x1="768.0" y1="143.5" x2="768.0" y2="129.5"/><line x1="774.0" y1="143.5" x2="774.0" y2="129.5"/>
+</g>
+<circle cx="820.0" cy="136.5" r="9" fill="#3d4a5c"/><text class="n" x="820.0" y="140.0" text-anchor="middle">2</text></g>
+<g><title>fk_book_copies_book: book_copies.book_id → books.book_id</title><path class="edge" d="M610.0,393.0 L610.0,323.0"/>
+<g class="m">
+<line x1="610.0" y1="378.0" x2="602.0" y2="393.0"/><line x1="610.0" y1="378.0" x2="610.0" y2="393.0"/><line x1="610.0" y1="378.0" x2="618.0" y2="393.0"/><circle cx="610.0" cy="372.0" r="4.5" fill="#ffffff"/>
+<line x1="603.0" y1="331.0" x2="617.0" y2="331.0"/><line x1="603.0" y1="337.0" x2="617.0" y2="337.0"/>
+</g>
+<circle cx="610.0" cy="358.0" r="9" fill="#3d4a5c"/><text class="n" x="610.0" y="361.5" text-anchor="middle">3</text></g>
+<g><title>fk_books_category: books.category_id → categories.category_id</title><path class="edge" d="M460.0,220.5 L382.0,220.5 L382.0,433.5 L340.0,433.5"/>
+<g class="m">
+<line x1="445.0" y1="220.5" x2="460.0" y2="228.5"/><line x1="445.0" y1="220.5" x2="460.0" y2="220.5"/><line x1="445.0" y1="220.5" x2="460.0" y2="212.5"/><circle cx="439.0" cy="220.5" r="4.5" fill="#ffffff"/>
+<line x1="348.0" y1="440.5" x2="348.0" y2="426.5"/><line x1="354.0" y1="440.5" x2="354.0" y2="426.5"/>
+</g>
+<circle cx="382.0" cy="327.0" r="9" fill="#3d4a5c"/><text class="n" x="382.0" y="330.5" text-anchor="middle">4</text></g>
+<g><title>fk_books_publisher: books.publisher_id → publishers.publisher_id</title><path class="edge" d="M460.0,199.5 L400.0,199.5 L400.0,136.5 L340.0,136.5"/>
+<g class="m">
+<line x1="445.0" y1="199.5" x2="460.0" y2="207.5"/><line x1="445.0" y1="199.5" x2="460.0" y2="199.5"/><line x1="445.0" y1="199.5" x2="460.0" y2="191.5"/><circle cx="439.0" cy="199.5" r="4.5" fill="#ffffff"/>
+<line x1="348.0" y1="143.5" x2="348.0" y2="129.5"/><line x1="354.0" y1="143.5" x2="354.0" y2="129.5"/>
+</g>
+<circle cx="400.0" cy="168.0" r="9" fill="#3d4a5c"/><text class="n" x="400.0" y="171.5" text-anchor="middle">5</text></g>
+<g><title>fk_fines_loan: fines.loan_id → loans.loan_id</title><path class="edge" d="M610.0,945.0 L610.0,875.0"/>
+<g class="m">
+<line x1="617.0" y1="935.0" x2="603.0" y2="935.0"/><circle cx="610.0" cy="925.0" r="4.5" fill="#ffffff"/>
+<line x1="603.0" y1="883.0" x2="617.0" y2="883.0"/><line x1="603.0" y1="889.0" x2="617.0" y2="889.0"/>
+</g>
+<circle cx="610.0" cy="910.0" r="9" fill="#3d4a5c"/><text class="n" x="610.0" y="913.5" text-anchor="middle">6</text></g>
+<g><title>fk_loans_copy: loans.copy_id → book_copies.copy_id</title><path class="edge" d="M610.0,690.0 L610.0,578.0"/>
+<g class="m">
+<line x1="610.0" y1="675.0" x2="602.0" y2="690.0"/><line x1="610.0" y1="675.0" x2="610.0" y2="690.0"/><line x1="610.0" y1="675.0" x2="618.0" y2="690.0"/><circle cx="610.0" cy="669.0" r="4.5" fill="#ffffff"/>
+<line x1="603.0" y1="586.0" x2="617.0" y2="586.0"/><line x1="603.0" y1="592.0" x2="617.0" y2="592.0"/>
+</g>
+<circle cx="610.0" cy="634.0" r="9" fill="#3d4a5c"/><text class="n" x="610.0" y="637.5" text-anchor="middle">7</text></g>
+<g><title>fk_loans_member: loans.member_id → members.member_id</title><path class="edge" d="M760.0,772.5 L1240.0,772.5 L1240.0,433.5 L1300.0,433.5"/>
+<g class="m">
+<line x1="775.0" y1="772.5" x2="760.0" y2="764.5"/><line x1="775.0" y1="772.5" x2="760.0" y2="772.5"/><line x1="775.0" y1="772.5" x2="760.0" y2="780.5"/><circle cx="781.0" cy="772.5" r="4.5" fill="#ffffff"/>
+<line x1="1292.0" y1="426.5" x2="1292.0" y2="440.5"/><line x1="1286.0" y1="426.5" x2="1286.0" y2="440.5"/>
+</g>
+<circle cx="1000.0" cy="772.5" r="9" fill="#3d4a5c"/><text class="n" x="1000.0" y="776.0" text-anchor="middle">8</text></g>
+<g><title>fk_loans_staff: loans.issued_by → staff.staff_id</title><path class="edge" d="M460.0,793.5 L418.0,793.5 L418.0,730.5 L340.0,730.5"/>
+<g class="m">
+<line x1="445.0" y1="793.5" x2="460.0" y2="801.5"/><line x1="445.0" y1="793.5" x2="460.0" y2="793.5"/><line x1="445.0" y1="793.5" x2="460.0" y2="785.5"/><circle cx="439.0" cy="793.5" r="4.5" fill="#ffffff"/>
+<line x1="348.0" y1="737.5" x2="348.0" y2="723.5"/><line x1="354.0" y1="737.5" x2="354.0" y2="723.5"/>
+</g>
+<circle cx="379.0" cy="730.5" r="9" fill="#3d4a5c"/><text class="n" x="379.0" y="734.0" text-anchor="middle">9</text></g>
+<g><title>fk_reservations_book: reservations.book_id → books.book_id</title><path class="edge" d="M880.0,454.5 L829.0,454.5 L829.0,136.5 L760.0,136.5"/>
+<g class="m">
+<line x1="865.0" y1="454.5" x2="880.0" y2="462.5"/><line x1="865.0" y1="454.5" x2="880.0" y2="454.5"/><line x1="865.0" y1="454.5" x2="880.0" y2="446.5"/><circle cx="859.0" cy="454.5" r="4.5" fill="#ffffff"/>
+<line x1="768.0" y1="143.5" x2="768.0" y2="129.5"/><line x1="774.0" y1="143.5" x2="774.0" y2="129.5"/>
+</g>
+<circle cx="829.0" cy="295.5" r="9" fill="#3d4a5c"/><text class="n" x="829.0" y="299.0" text-anchor="middle">10</text></g>
+<g><title>fk_reservations_member: reservations.member_id → members.member_id</title><path class="edge" d="M1180.0,475.5 L1258.0,475.5 L1258.0,433.5 L1300.0,433.5"/>
+<g class="m">
+<line x1="1195.0" y1="475.5" x2="1180.0" y2="467.5"/><line x1="1195.0" y1="475.5" x2="1180.0" y2="475.5"/><line x1="1195.0" y1="475.5" x2="1180.0" y2="483.5"/><circle cx="1201.0" cy="475.5" r="4.5" fill="#ffffff"/>
+<line x1="1292.0" y1="426.5" x2="1292.0" y2="440.5"/><line x1="1286.0" y1="426.5" x2="1286.0" y2="440.5"/>
+</g>
+<circle cx="1219.0" cy="475.5" r="9" fill="#3d4a5c"/><text class="n" x="1219.0" y="479.0" text-anchor="middle">11</text></g>
+<g><title>publishers (Reference data)</title>
+<rect x="42" y="99" width="300" height="143" rx="7" fill="#000" opacity="0.08"/>
+<rect x="40" y="96" width="300" height="143" rx="7" fill="#fff" stroke="#5b6b8c" stroke-width="1.5"/>
+<path d="M40,126 V103 Q40,96 47,96 H333 Q340,96 340,103 V126 Z" fill="#5b6b8c"/>
+<text class="h" x="52" y="116">publishers</text>
+<rect x="50" y="131" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="60" y="140" text-anchor="middle">PK</text>
+<text class="t pk" x="100" y="141"><tspan fill="#5b6b8c" font-size="10">◆</tspan> publisher_id</text>
+<text class="ty" x="330" y="141" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="41" y="147" width="298" height="21" fill="#f3f5f8"/>
+<rect x="50" y="152" width="20" height="12" rx="3" fill="#2f6db5"/><text class="b" x="60" y="161" text-anchor="middle">UQ</text>
+<text class="t" x="100" y="162"><tspan fill="#5b6b8c" font-size="10">◆</tspan> name</text>
+<text class="ty" x="330" y="162" text-anchor="end"><title>varchar(120) NOT NULL</title>VARCHAR(120)</text>
+<text class="t" x="100" y="183"><tspan fill="#5b6b8c" font-size="10">◇</tspan> city</text>
+<text class="ty" x="330" y="183" text-anchor="end"><title>varchar(80) NULL</title>VARCHAR(80)</text>
+<rect x="41" y="189" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="100" y="204"><tspan fill="#5b6b8c" font-size="10">◇</tspan> country</text>
+<text class="ty" x="330" y="204" text-anchor="end"><title>varchar(80) NULL</title>VARCHAR(80)</text>
+<text class="t" x="100" y="225"><tspan fill="#5b6b8c" font-size="10">◇</tspan> website</text>
+<text class="ty" x="330" y="225" text-anchor="end"><title>varchar(200) NULL</title>VARCHAR(200)</text>
+</g>
+<g><title>books (Catalogue)</title>
+<rect x="462" y="99" width="300" height="227" rx="7" fill="#000" opacity="0.08"/>
+<rect x="460" y="96" width="300" height="227" rx="7" fill="#fff" stroke="#2f7d6d" stroke-width="1.5"/>
+<path d="M460,126 V103 Q460,96 467,96 H753 Q760,96 760,103 V126 Z" fill="#2f7d6d"/>
+<text class="h" x="472" y="116">books</text>
+<rect x="470" y="131" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="480" y="140" text-anchor="middle">PK</text>
+<text class="t pk" x="520" y="141"><tspan fill="#2f7d6d" font-size="10">◆</tspan> book_id</text>
+<text class="ty" x="750" y="141" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="461" y="147" width="298" height="21" fill="#f3f5f8"/>
+<rect x="470" y="152" width="20" height="12" rx="3" fill="#2f6db5"/><text class="b" x="480" y="161" text-anchor="middle">UQ</text>
+<text class="t" x="520" y="162"><tspan fill="#2f7d6d" font-size="10">◆</tspan> isbn</text>
+<text class="ty" x="750" y="162" text-anchor="end"><title>char(13) NOT NULL</title>CHAR(13)</text>
+<rect x="470" y="173" width="20" height="12" rx="3" fill="#6b7280"/><text class="b" x="480" y="182" text-anchor="middle">IX</text>
+<text class="t" x="520" y="183"><tspan fill="#2f7d6d" font-size="10">◆</tspan> title</text>
+<text class="ty" x="750" y="183" text-anchor="end"><title>varchar(255) NOT NULL</title>VARCHAR(255)</text>
+<rect x="461" y="189" width="298" height="21" fill="#f3f5f8"/>
+<rect x="470" y="194" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="480" y="203" text-anchor="middle">FK</text>
+<text class="t" x="520" y="204"><tspan fill="#2f7d6d" font-size="10">◆</tspan> publisher_id</text>
+<text class="ty" x="750" y="204" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="470" y="215" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="480" y="224" text-anchor="middle">FK</text>
+<text class="t" x="520" y="225"><tspan fill="#2f7d6d" font-size="10">◆</tspan> category_id</text>
+<text class="ty" x="750" y="225" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="461" y="231" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="520" y="246"><tspan fill="#2f7d6d" font-size="10">◆</tspan> publication_year</text>
+<text class="ty" x="750" y="246" text-anchor="end"><title>smallint unsigned NOT NULL</title>SMALLINT UNSIGNED</text>
+<text class="t" x="520" y="267"><tspan fill="#2f7d6d" font-size="10">◆</tspan> edition</text>
+<text class="ty" x="750" y="267" text-anchor="end"><title>tinyint unsigned NOT NULL</title>TINYINT UNSIGNED</text>
+<rect x="461" y="273" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="520" y="288"><tspan fill="#2f7d6d" font-size="10">◆</tspan> language</text>
+<text class="ty" x="750" y="288" text-anchor="end"><title>varchar(30) NOT NULL</title>VARCHAR(30)</text>
+<text class="t" x="520" y="309"><tspan fill="#2f7d6d" font-size="10">◇</tspan> pages</text>
+<text class="ty" x="750" y="309" text-anchor="end"><title>smallint unsigned NULL</title>SMALLINT UNSIGNED</text>
+</g>
+<g><title>book_authors (Catalogue)</title>
+<rect x="882" y="99" width="300" height="101" rx="7" fill="#000" opacity="0.08"/>
+<rect x="880" y="96" width="300" height="101" rx="7" fill="#fff" stroke="#2f7d6d" stroke-width="1.5"/>
+<path d="M880,126 V103 Q880,96 887,96 H1173 Q1180,96 1180,103 V126 Z" fill="#2f7d6d"/>
+<text class="h" x="892" y="116">book_authors</text>
+<rect x="890" y="131" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="900" y="140" text-anchor="middle">PK</text>
+<rect x="913" y="131" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="923" y="140" text-anchor="middle">FK</text>
+<text class="t pk" x="940" y="141"><tspan fill="#2f7d6d" font-size="10">◆</tspan> book_id</text>
+<text class="ty" x="1170" y="141" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="881" y="147" width="298" height="21" fill="#f3f5f8"/>
+<rect x="890" y="152" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="900" y="161" text-anchor="middle">PK</text>
+<rect x="913" y="152" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="923" y="161" text-anchor="middle">FK</text>
+<text class="t pk" x="940" y="162"><tspan fill="#2f7d6d" font-size="10">◆</tspan> author_id</text>
+<text class="ty" x="1170" y="162" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<text class="t" x="940" y="183"><tspan fill="#2f7d6d" font-size="10">◆</tspan> author_order</text>
+<text class="ty" x="1170" y="183" text-anchor="end"><title>tinyint unsigned NOT NULL</title>TINYINT UNSIGNED</text>
+</g>
+<g><title>authors (Reference data)</title>
+<rect x="1302" y="99" width="300" height="143" rx="7" fill="#000" opacity="0.08"/>
+<rect x="1300" y="96" width="300" height="143" rx="7" fill="#fff" stroke="#5b6b8c" stroke-width="1.5"/>
+<path d="M1300,126 V103 Q1300,96 1307,96 H1593 Q1600,96 1600,103 V126 Z" fill="#5b6b8c"/>
+<text class="h" x="1312" y="116">authors</text>
+<rect x="1310" y="131" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="1320" y="140" text-anchor="middle">PK</text>
+<text class="t pk" x="1360" y="141"><tspan fill="#5b6b8c" font-size="10">◆</tspan> author_id</text>
+<text class="ty" x="1590" y="141" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="1301" y="147" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="1360" y="162"><tspan fill="#5b6b8c" font-size="10">◆</tspan> first_name</text>
+<text class="ty" x="1590" y="162" text-anchor="end"><title>varchar(60) NOT NULL</title>VARCHAR(60)</text>
+<rect x="1310" y="173" width="20" height="12" rx="3" fill="#6b7280"/><text class="b" x="1320" y="182" text-anchor="middle">IX</text>
+<text class="t" x="1360" y="183"><tspan fill="#5b6b8c" font-size="10">◆</tspan> last_name</text>
+<text class="ty" x="1590" y="183" text-anchor="end"><title>varchar(60) NOT NULL</title>VARCHAR(60)</text>
+<rect x="1301" y="189" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="1360" y="204"><tspan fill="#5b6b8c" font-size="10">◇</tspan> nationality</text>
+<text class="ty" x="1590" y="204" text-anchor="end"><title>varchar(60) NULL</title>VARCHAR(60)</text>
+<text class="t" x="1360" y="225"><tspan fill="#5b6b8c" font-size="10">◇</tspan> birth_year</text>
+<text class="ty" x="1590" y="225" text-anchor="end"><title>smallint unsigned NULL</title>SMALLINT UNSIGNED</text>
+</g>
+<g><title>categories (Reference data)</title>
+<rect x="42" y="396" width="300" height="101" rx="7" fill="#000" opacity="0.08"/>
+<rect x="40" y="393" width="300" height="101" rx="7" fill="#fff" stroke="#5b6b8c" stroke-width="1.5"/>
+<path d="M40,423 V400 Q40,393 47,393 H333 Q340,393 340,400 V423 Z" fill="#5b6b8c"/>
+<text class="h" x="52" y="413">categories</text>
+<rect x="50" y="428" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="60" y="437" text-anchor="middle">PK</text>
+<text class="t pk" x="100" y="438"><tspan fill="#5b6b8c" font-size="10">◆</tspan> category_id</text>
+<text class="ty" x="330" y="438" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="41" y="444" width="298" height="21" fill="#f3f5f8"/>
+<rect x="50" y="449" width="20" height="12" rx="3" fill="#2f6db5"/><text class="b" x="60" y="458" text-anchor="middle">UQ</text>
+<text class="t" x="100" y="459"><tspan fill="#5b6b8c" font-size="10">◆</tspan> name</text>
+<text class="ty" x="330" y="459" text-anchor="end"><title>varchar(60) NOT NULL</title>VARCHAR(60)</text>
+<text class="t" x="100" y="480"><tspan fill="#5b6b8c" font-size="10">◇</tspan> description</text>
+<text class="ty" x="330" y="480" text-anchor="end"><title>varchar(255) NULL</title>VARCHAR(255)</text>
+</g>
+<g><title>book_copies (Catalogue)</title>
+<rect x="462" y="396" width="300" height="185" rx="7" fill="#000" opacity="0.08"/>
+<rect x="460" y="393" width="300" height="185" rx="7" fill="#fff" stroke="#2f7d6d" stroke-width="1.5"/>
+<path d="M460,423 V400 Q460,393 467,393 H753 Q760,393 760,400 V423 Z" fill="#2f7d6d"/>
+<text class="h" x="472" y="413">book_copies</text>
+<rect x="470" y="428" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="480" y="437" text-anchor="middle">PK</text>
+<text class="t pk" x="520" y="438"><tspan fill="#2f7d6d" font-size="10">◆</tspan> copy_id</text>
+<text class="ty" x="750" y="438" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="461" y="444" width="298" height="21" fill="#f3f5f8"/>
+<rect x="470" y="449" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="480" y="458" text-anchor="middle">FK</text>
+<text class="t" x="520" y="459"><tspan fill="#2f7d6d" font-size="10">◆</tspan> book_id</text>
+<text class="ty" x="750" y="459" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="470" y="470" width="20" height="12" rx="3" fill="#2f6db5"/><text class="b" x="480" y="479" text-anchor="middle">UQ</text>
+<text class="t" x="520" y="480"><tspan fill="#2f7d6d" font-size="10">◆</tspan> barcode</text>
+<text class="ty" x="750" y="480" text-anchor="end"><title>varchar(20) NOT NULL</title>VARCHAR(20)</text>
+<rect x="461" y="486" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="520" y="501"><tspan fill="#2f7d6d" font-size="10">◆</tspan> acquisition_date</text>
+<text class="ty" x="750" y="501" text-anchor="end"><title>date NOT NULL</title>DATE</text>
+<text class="t" x="520" y="522"><tspan fill="#2f7d6d" font-size="10">◆</tspan> shelf_location</text>
+<text class="ty" x="750" y="522" text-anchor="end"><title>varchar(10) NOT NULL</title>VARCHAR(10)</text>
+<rect x="461" y="528" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="520" y="543"><tspan fill="#2f7d6d" font-size="10">◆</tspan> copy_condition</text>
+<text class="ty" x="750" y="543" text-anchor="end"><title>enum(&#x27;New&#x27;,&#x27;Good&#x27;,&#x27;Fair&#x27;,&#x27;Damaged&#x27;) NOT NULL</title>ENUM(4)</text>
+<text class="t" x="520" y="564"><tspan fill="#2f7d6d" font-size="10">◆</tspan> status</text>
+<text class="ty" x="750" y="564" text-anchor="end"><title>enum(&#x27;Available&#x27;,&#x27;On Loan&#x27;,&#x27;Reserved&#x27;,&#x27;Maintenance&#x27;,&#x27;Lost&#x27;) NOT NULL</title>ENUM(5)</text>
+</g>
+<g><title>reservations (Circulation)</title>
+<rect x="882" y="396" width="300" height="164" rx="7" fill="#000" opacity="0.08"/>
+<rect x="880" y="393" width="300" height="164" rx="7" fill="#fff" stroke="#8c3b4a" stroke-width="1.5"/>
+<path d="M880,423 V400 Q880,393 887,393 H1173 Q1180,393 1180,400 V423 Z" fill="#8c3b4a"/>
+<text class="h" x="892" y="413">reservations</text>
+<rect x="890" y="428" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="900" y="437" text-anchor="middle">PK</text>
+<text class="t pk" x="940" y="438"><tspan fill="#8c3b4a" font-size="10">◆</tspan> reservation_id</text>
+<text class="ty" x="1170" y="438" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="881" y="444" width="298" height="21" fill="#f3f5f8"/>
+<rect x="890" y="449" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="900" y="458" text-anchor="middle">FK</text>
+<text class="t" x="940" y="459"><tspan fill="#8c3b4a" font-size="10">◆</tspan> book_id</text>
+<text class="ty" x="1170" y="459" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="890" y="470" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="900" y="479" text-anchor="middle">FK</text>
+<text class="t" x="940" y="480"><tspan fill="#8c3b4a" font-size="10">◆</tspan> member_id</text>
+<text class="ty" x="1170" y="480" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="881" y="486" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="940" y="501"><tspan fill="#8c3b4a" font-size="10">◆</tspan> reservation_date</text>
+<text class="ty" x="1170" y="501" text-anchor="end"><title>date NOT NULL</title>DATE</text>
+<text class="t" x="940" y="522"><tspan fill="#8c3b4a" font-size="10">◆</tspan> expiry_date</text>
+<text class="ty" x="1170" y="522" text-anchor="end"><title>date NOT NULL</title>DATE</text>
+<rect x="881" y="528" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="940" y="543"><tspan fill="#8c3b4a" font-size="10">◆</tspan> status</text>
+<text class="ty" x="1170" y="543" text-anchor="end"><title>enum(&#x27;Pending&#x27;,&#x27;Fulfilled&#x27;,&#x27;Cancelled&#x27;,&#x27;Expired&#x27;) NOT NULL</title>ENUM(4)</text>
+</g>
+<g><title>members (People)</title>
+<rect x="1302" y="396" width="300" height="227" rx="7" fill="#000" opacity="0.08"/>
+<rect x="1300" y="393" width="300" height="227" rx="7" fill="#fff" stroke="#8a5a2b" stroke-width="1.5"/>
+<path d="M1300,423 V400 Q1300,393 1307,393 H1593 Q1600,393 1600,400 V423 Z" fill="#8a5a2b"/>
+<text class="h" x="1312" y="413">members</text>
+<rect x="1310" y="428" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="1320" y="437" text-anchor="middle">PK</text>
+<text class="t pk" x="1360" y="438"><tspan fill="#8a5a2b" font-size="10">◆</tspan> member_id</text>
+<text class="ty" x="1590" y="438" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="1301" y="444" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="1360" y="459"><tspan fill="#8a5a2b" font-size="10">◆</tspan> first_name</text>
+<text class="ty" x="1590" y="459" text-anchor="end"><title>varchar(60) NOT NULL</title>VARCHAR(60)</text>
+<rect x="1310" y="470" width="20" height="12" rx="3" fill="#6b7280"/><text class="b" x="1320" y="479" text-anchor="middle">IX</text>
+<text class="t" x="1360" y="480"><tspan fill="#8a5a2b" font-size="10">◆</tspan> last_name</text>
+<text class="ty" x="1590" y="480" text-anchor="end"><title>varchar(60) NOT NULL</title>VARCHAR(60)</text>
+<rect x="1301" y="486" width="298" height="21" fill="#f3f5f8"/>
+<rect x="1310" y="491" width="20" height="12" rx="3" fill="#2f6db5"/><text class="b" x="1320" y="500" text-anchor="middle">UQ</text>
+<text class="t" x="1360" y="501"><tspan fill="#8a5a2b" font-size="10">◆</tspan> email</text>
+<text class="ty" x="1590" y="501" text-anchor="end"><title>varchar(120) NOT NULL</title>VARCHAR(120)</text>
+<text class="t" x="1360" y="522"><tspan fill="#8a5a2b" font-size="10">◇</tspan> phone</text>
+<text class="ty" x="1590" y="522" text-anchor="end"><title>varchar(20) NULL</title>VARCHAR(20)</text>
+<rect x="1301" y="528" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="1360" y="543"><tspan fill="#8a5a2b" font-size="10">◇</tspan> address</text>
+<text class="ty" x="1590" y="543" text-anchor="end"><title>varchar(255) NULL</title>VARCHAR(255)</text>
+<text class="t" x="1360" y="564"><tspan fill="#8a5a2b" font-size="10">◆</tspan> membership_type</text>
+<text class="ty" x="1590" y="564" text-anchor="end"><title>enum(&#x27;Student&#x27;,&#x27;Faculty&#x27;,&#x27;Public&#x27;) NOT NULL</title>ENUM(3)</text>
+<rect x="1301" y="570" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="1360" y="585"><tspan fill="#8a5a2b" font-size="10">◆</tspan> join_date</text>
+<text class="ty" x="1590" y="585" text-anchor="end"><title>date NOT NULL</title>DATE</text>
+<text class="t" x="1360" y="606"><tspan fill="#8a5a2b" font-size="10">◆</tspan> status</text>
+<text class="ty" x="1590" y="606" text-anchor="end"><title>enum(&#x27;Active&#x27;,&#x27;Suspended&#x27;,&#x27;Expired&#x27;) NOT NULL</title>ENUM(3)</text>
+</g>
+<g><title>staff (People)</title>
+<rect x="42" y="693" width="300" height="164" rx="7" fill="#000" opacity="0.08"/>
+<rect x="40" y="690" width="300" height="164" rx="7" fill="#fff" stroke="#8a5a2b" stroke-width="1.5"/>
+<path d="M40,720 V697 Q40,690 47,690 H333 Q340,690 340,697 V720 Z" fill="#8a5a2b"/>
+<text class="h" x="52" y="710">staff</text>
+<rect x="50" y="725" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="60" y="734" text-anchor="middle">PK</text>
+<text class="t pk" x="100" y="735"><tspan fill="#8a5a2b" font-size="10">◆</tspan> staff_id</text>
+<text class="ty" x="330" y="735" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="41" y="741" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="100" y="756"><tspan fill="#8a5a2b" font-size="10">◆</tspan> first_name</text>
+<text class="ty" x="330" y="756" text-anchor="end"><title>varchar(60) NOT NULL</title>VARCHAR(60)</text>
+<text class="t" x="100" y="777"><tspan fill="#8a5a2b" font-size="10">◆</tspan> last_name</text>
+<text class="ty" x="330" y="777" text-anchor="end"><title>varchar(60) NOT NULL</title>VARCHAR(60)</text>
+<rect x="41" y="783" width="298" height="21" fill="#f3f5f8"/>
+<rect x="50" y="788" width="20" height="12" rx="3" fill="#2f6db5"/><text class="b" x="60" y="797" text-anchor="middle">UQ</text>
+<text class="t" x="100" y="798"><tspan fill="#8a5a2b" font-size="10">◆</tspan> email</text>
+<text class="ty" x="330" y="798" text-anchor="end"><title>varchar(120) NOT NULL</title>VARCHAR(120)</text>
+<text class="t" x="100" y="819"><tspan fill="#8a5a2b" font-size="10">◆</tspan> role</text>
+<text class="ty" x="330" y="819" text-anchor="end"><title>enum(&#x27;Librarian&#x27;,&#x27;Assistant Librarian&#x27;,&#x27;Clerk&#x27;,&#x27;Administrator&#x27;) NOT NULL</title>ENUM(4)</text>
+<rect x="41" y="825" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="100" y="840"><tspan fill="#8a5a2b" font-size="10">◆</tspan> hire_date</text>
+<text class="ty" x="330" y="840" text-anchor="end"><title>date NOT NULL</title>DATE</text>
+</g>
+<g><title>loans (Circulation)</title>
+<rect x="462" y="693" width="300" height="185" rx="7" fill="#000" opacity="0.08"/>
+<rect x="460" y="690" width="300" height="185" rx="7" fill="#fff" stroke="#8c3b4a" stroke-width="1.5"/>
+<path d="M460,720 V697 Q460,690 467,690 H753 Q760,690 760,697 V720 Z" fill="#8c3b4a"/>
+<text class="h" x="472" y="710">loans</text>
+<rect x="470" y="725" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="480" y="734" text-anchor="middle">PK</text>
+<text class="t pk" x="520" y="735"><tspan fill="#8c3b4a" font-size="10">◆</tspan> loan_id</text>
+<text class="ty" x="750" y="735" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="461" y="741" width="298" height="21" fill="#f3f5f8"/>
+<rect x="470" y="746" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="480" y="755" text-anchor="middle">FK</text>
+<text class="t" x="520" y="756"><tspan fill="#8c3b4a" font-size="10">◆</tspan> copy_id</text>
+<text class="ty" x="750" y="756" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="470" y="767" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="480" y="776" text-anchor="middle">FK</text>
+<text class="t" x="520" y="777"><tspan fill="#8c3b4a" font-size="10">◆</tspan> member_id</text>
+<text class="ty" x="750" y="777" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="461" y="783" width="298" height="21" fill="#f3f5f8"/>
+<rect x="470" y="788" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="480" y="797" text-anchor="middle">FK</text>
+<text class="t" x="520" y="798"><tspan fill="#8c3b4a" font-size="10">◆</tspan> issued_by</text>
+<text class="ty" x="750" y="798" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<text class="t" x="520" y="819"><tspan fill="#8c3b4a" font-size="10">◆</tspan> loan_date</text>
+<text class="ty" x="750" y="819" text-anchor="end"><title>date NOT NULL</title>DATE</text>
+<rect x="461" y="825" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="520" y="840"><tspan fill="#8c3b4a" font-size="10">◆</tspan> due_date</text>
+<text class="ty" x="750" y="840" text-anchor="end"><title>date NOT NULL</title>DATE</text>
+<rect x="470" y="851" width="20" height="12" rx="3" fill="#6b7280"/><text class="b" x="480" y="860" text-anchor="middle">IX</text>
+<text class="t" x="520" y="861"><tspan fill="#8c3b4a" font-size="10">◇</tspan> return_date</text>
+<text class="ty" x="750" y="861" text-anchor="end"><title>date NULL</title>DATE</text>
+</g>
+<g><title>fines (Circulation)</title>
+<rect x="462" y="948" width="300" height="185" rx="7" fill="#000" opacity="0.08"/>
+<rect x="460" y="945" width="300" height="185" rx="7" fill="#fff" stroke="#8c3b4a" stroke-width="1.5"/>
+<path d="M460,975 V952 Q460,945 467,945 H753 Q760,945 760,952 V975 Z" fill="#8c3b4a"/>
+<text class="h" x="472" y="965">fines</text>
+<rect x="470" y="980" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="480" y="989" text-anchor="middle">PK</text>
+<text class="t pk" x="520" y="990"><tspan fill="#8c3b4a" font-size="10">◆</tspan> fine_id</text>
+<text class="ty" x="750" y="990" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<rect x="461" y="996" width="298" height="21" fill="#f3f5f8"/>
+<rect x="470" y="1001" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="480" y="1010" text-anchor="middle">FK</text>
+<rect x="493" y="1001" width="20" height="12" rx="3" fill="#2f6db5"/><text class="b" x="503" y="1010" text-anchor="middle">UQ</text>
+<text class="t" x="520" y="1011"><tspan fill="#8c3b4a" font-size="10">◆</tspan> loan_id</text>
+<text class="ty" x="750" y="1011" text-anchor="end"><title>int unsigned NOT NULL</title>INT UNSIGNED</text>
+<text class="t" x="520" y="1032"><tspan fill="#8c3b4a" font-size="10">◆</tspan> amount</text>
+<text class="ty" x="750" y="1032" text-anchor="end"><title>decimal(8,2) NOT NULL</title>DECIMAL(8,2)</text>
+<rect x="461" y="1038" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="520" y="1053"><tspan fill="#8c3b4a" font-size="10">◆</tspan> reason</text>
+<text class="ty" x="750" y="1053" text-anchor="end"><title>varchar(120) NOT NULL</title>VARCHAR(120)</text>
+<text class="t" x="520" y="1074"><tspan fill="#8c3b4a" font-size="10">◆</tspan> issued_date</text>
+<text class="ty" x="750" y="1074" text-anchor="end"><title>date NOT NULL</title>DATE</text>
+<rect x="461" y="1080" width="298" height="21" fill="#f3f5f8"/>
+<text class="t" x="520" y="1095"><tspan fill="#8c3b4a" font-size="10">◇</tspan> paid_date</text>
+<text class="ty" x="750" y="1095" text-anchor="end"><title>date NULL</title>DATE</text>
+<text class="t" x="520" y="1116"><tspan fill="#8c3b4a" font-size="10">◆</tspan> status</text>
+<text class="ty" x="750" y="1116" text-anchor="end"><title>enum(&#x27;Unpaid&#x27;,&#x27;Paid&#x27;,&#x27;Waived&#x27;) NOT NULL</title>ENUM(3)</text>
+</g>
+<rect x="880" y="945" width="720" height="300" rx="7" fill="#fff" stroke="#d0d7de"/>
+<text x="894" y="971" font-size="14" font-weight="700" fill="#1f2328">Relationships (foreign keys)</text>
+<circle cx="902" cy="987" r="9" fill="#3d4a5c"/><text class="n" x="902" y="990.5" text-anchor="middle">1</text>
+<text class="lg" x="920" y="991"><tspan font-weight="700">fk_book_authors_author</tspan>  book_authors.author_id → authors.author_id</text>
+<text class="lgs" x="1586" y="991" text-anchor="end">1 : N · DEL RESTRICT · UPD CASCADE</text>
+<circle cx="902" cy="1009" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1012.5" text-anchor="middle">2</text>
+<text class="lg" x="920" y="1013"><tspan font-weight="700">fk_book_authors_book</tspan>  book_authors.book_id → books.book_id</text>
+<text class="lgs" x="1586" y="1013" text-anchor="end">1 : N · DEL CASCADE · UPD CASCADE</text>
+<circle cx="902" cy="1031" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1034.5" text-anchor="middle">3</text>
+<text class="lg" x="920" y="1035"><tspan font-weight="700">fk_book_copies_book</tspan>  book_copies.book_id → books.book_id</text>
+<text class="lgs" x="1586" y="1035" text-anchor="end">1 : N · DEL RESTRICT · UPD CASCADE</text>
+<circle cx="902" cy="1053" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1056.5" text-anchor="middle">4</text>
+<text class="lg" x="920" y="1057"><tspan font-weight="700">fk_books_category</tspan>  books.category_id → categories.category_id</text>
+<text class="lgs" x="1586" y="1057" text-anchor="end">1 : N · DEL RESTRICT · UPD CASCADE</text>
+<circle cx="902" cy="1075" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1078.5" text-anchor="middle">5</text>
+<text class="lg" x="920" y="1079"><tspan font-weight="700">fk_books_publisher</tspan>  books.publisher_id → publishers.publisher_id</text>
+<text class="lgs" x="1586" y="1079" text-anchor="end">1 : N · DEL RESTRICT · UPD CASCADE</text>
+<circle cx="902" cy="1097" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1100.5" text-anchor="middle">6</text>
+<text class="lg" x="920" y="1101"><tspan font-weight="700">fk_fines_loan</tspan>  fines.loan_id → loans.loan_id</text>
+<text class="lgs" x="1586" y="1101" text-anchor="end">1 : 0..1 · DEL RESTRICT · UPD CASCADE</text>
+<circle cx="902" cy="1119" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1122.5" text-anchor="middle">7</text>
+<text class="lg" x="920" y="1123"><tspan font-weight="700">fk_loans_copy</tspan>  loans.copy_id → book_copies.copy_id</text>
+<text class="lgs" x="1586" y="1123" text-anchor="end">1 : N · DEL RESTRICT · UPD CASCADE</text>
+<circle cx="902" cy="1141" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1144.5" text-anchor="middle">8</text>
+<text class="lg" x="920" y="1145"><tspan font-weight="700">fk_loans_member</tspan>  loans.member_id → members.member_id</text>
+<text class="lgs" x="1586" y="1145" text-anchor="end">1 : N · DEL RESTRICT · UPD CASCADE</text>
+<circle cx="902" cy="1163" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1166.5" text-anchor="middle">9</text>
+<text class="lg" x="920" y="1167"><tspan font-weight="700">fk_loans_staff</tspan>  loans.issued_by → staff.staff_id</text>
+<text class="lgs" x="1586" y="1167" text-anchor="end">1 : N · DEL RESTRICT · UPD CASCADE</text>
+<circle cx="902" cy="1185" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1188.5" text-anchor="middle">10</text>
+<text class="lg" x="920" y="1189"><tspan font-weight="700">fk_reservations_book</tspan>  reservations.book_id → books.book_id</text>
+<text class="lgs" x="1586" y="1189" text-anchor="end">1 : N · DEL RESTRICT · UPD CASCADE</text>
+<circle cx="902" cy="1207" r="9" fill="#3d4a5c"/><text class="n" x="902" y="1210.5" text-anchor="middle">11</text>
+<text class="lg" x="920" y="1211"><tspan font-weight="700">fk_reservations_member</tspan>  reservations.member_id → members.member_id</text>
+<text class="lgs" x="1586" y="1211" text-anchor="end">1 : N · DEL RESTRICT · UPD CASCADE</text>
+<rect x="40" y="945" width="300" height="300" rx="7" fill="#fff" stroke="#d0d7de"/>
+<text x="54" y="971" font-size="14" font-weight="700" fill="#1f2328">Notation</text>
+<rect x="54" y="985" width="20" height="12" rx="3" fill="#b8860b"/><text class="b" x="64" y="994" text-anchor="middle">PK</text><text class="lg" x="84" y="995">Primary key</text>
+<rect x="54" y="1005" width="20" height="12" rx="3" fill="#b23b3b"/><text class="b" x="64" y="1014" text-anchor="middle">FK</text><text class="lg" x="84" y="1015">Foreign key</text>
+<rect x="54" y="1025" width="20" height="12" rx="3" fill="#2f6db5"/><text class="b" x="64" y="1034" text-anchor="middle">UQ</text><text class="lg" x="84" y="1035">Unique key</text>
+<rect x="54" y="1045" width="20" height="12" rx="3" fill="#6b7280"/><text class="b" x="64" y="1054" text-anchor="middle">IX</text><text class="lg" x="84" y="1055">Indexed column</text>
+<text class="lg" x="54" y="1075">◆ NOT NULL    ◇ nullable</text>
+<g class="m">
+<line x1="60" y1="1097" x2="120" y2="1097"/>
+<line x1="112.0" y1="1090.0" x2="112.0" y2="1104.0"/><line x1="106.0" y1="1090.0" x2="106.0" y2="1104.0"/>
+</g><text class="lg" x="132" y="1101">exactly one (parent)</text><g class="m">
+<line x1="60" y1="1121" x2="120" y2="1121"/>
+<line x1="105.0" y1="1121.0" x2="120.0" y2="1129.0"/><line x1="105.0" y1="1121.0" x2="120.0" y2="1121.0"/><line x1="105.0" y1="1121.0" x2="120.0" y2="1113.0"/><circle cx="99.0" cy="1121.0" r="4.5" fill="#ffffff"/>
+</g><text class="lg" x="132" y="1125">zero or many (child)</text><g class="m">
+<line x1="60" y1="1145" x2="120" y2="1145"/>
+<line x1="110.0" y1="1138.0" x2="110.0" y2="1152.0"/><circle cx="100.0" cy="1145.0" r="4.5" fill="#ffffff"/>
+</g><text class="lg" x="132" y="1149">zero or one (child)</text><g class="m">
+</g>
+<rect x="54" y="1168" width="14" height="14" rx="3" fill="#5b6b8c"/><text class="lg" x="76" y="1179">Reference data</text>
+<rect x="54" y="1188" width="14" height="14" rx="3" fill="#2f7d6d"/><text class="lg" x="76" y="1199">Catalogue</text>
+<rect x="54" y="1208" width="14" height="14" rx="3" fill="#8a5a2b"/><text class="lg" x="76" y="1219">People</text>
+<rect x="54" y="1228" width="14" height="14" rx="3" fill="#8c3b4a"/><text class="lg" x="76" y="1239">Circulation</text>
+</svg>

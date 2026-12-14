@@ -1,0 +1,24 @@
+{
+  "name": "library-management",
+  "version": "1.0.0",
+  "description": "Library Management System - DBMS mini-project (Node.js + Express + MySQL)",
+  "type": "module",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:migrate": "node scripts/migrate.js",
+    "create-account": "node scripts/create-account.js",
+    "test": "node --test --test-concurrency=1 \"tests/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-session": "^1.19.0",
+    "mysql2": "^3.26.6"
+  }
+}

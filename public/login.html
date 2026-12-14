@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Library Management System</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <div class="brand brand-lg">
+      <span class="brand-mark" aria-hidden="true">📚</span>
+      <div>
+        <h1>Library Management System</h1>
+        <p class="muted">Staff sign in</p>
+      </div>
+    </div>
+    <form id="login-form" novalidate>
+      <label>Email
+        <input type="email" name="email" autocomplete="username" required autofocus>
+      </label>
+      <label>Password
+        <input type="password" name="password" autocomplete="current-password" required>
+      </label>
+      <p id="login-error" class="form-error" role="alert" hidden></p>
+      <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+    </form>
+    <p class="muted small">Accounts are created by an administrator (<code>npm run create-account</code>).</p>
+  </main>
+  <script type="module" src="/js/login.js"></script>
+</body>
+</html>
